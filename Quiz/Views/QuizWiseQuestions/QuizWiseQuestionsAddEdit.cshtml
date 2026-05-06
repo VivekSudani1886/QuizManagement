@@ -1,0 +1,95 @@
+﻿@model QuizWiseQuestionsModel
+@* @model DataTable *@
+@using System.Data
+@using QuizManagementSystem.Models
+
+<main id="main" class="main flex-grow-1">
+
+    <div class="pagetitle">
+        <h1>QuizWiseQuestion</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item">QuizWiseQuestion</li>
+                <li class="breadcrumb-item active">AddQuizWiseQuestion</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Add Quiz Wise Question</h5>
+            <div class="container mt-4">
+                <form method="post" asp-controller="QuizWiseQuestions" asp-action="QuizWiseQuestionAddEditMethod">
+                    <input type="hidden" asp-for="QuizWiseQuestionsID" />
+
+                    <div class="mb-3">
+                        <label for="totalQuestions" class="form-label">Select Quiz:</label>
+                        <select class="form-control" asp-for="QuizID" asp-items="@(new SelectList(ViewBag.QuizList, "QuizID", "QuizName"))">
+                            <option value="">Select Quiz</option>
+                        </select>
+                        <span asp-validation-for="QuizID" class="text-danger"></span>
+
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="selectedQuestionCount" class="form-label">Select Question:</label>
+                        <select class="form-control" asp-for="QuestionID" asp-items="@(new SelectList(ViewBag.QuestionList, "QuestionID", "QuestionText"))">
+                            <option value="">Select Question</option>
+                        </select>
+                        <span asp-validation-for="QuestionID" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="question_type" class="form-label">Select User:</label>
+                        <select class="form-control" asp-for="UserID" asp-items="@(new SelectList(ViewBag.userList, "UserID", "UserName"))">
+                            <option value="">Select User</option>
+                        </select>
+                        <span asp-validation-for="UserID" class="text-danger"></span>
+
+                    </div>
+
+
+
+                    @* <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                    <th>Question</th>
+                                    <th>Option A</th>
+                                    <th>Option B</th>
+                                    <th>Option C</th>
+                                    <th>Option D</th>
+                                    <th>Answer</th>
+                                    <th>Mark</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (DataRow dataRow in Model.Rows)
+                                {
+                                    <tr>
+                                        <td><input type="checkbox"></td>
+                                        <td>@dataRow["QuestionText"]</td>
+                                        <td>@dataRow["OptionA"]</td>
+                                        <td>@dataRow["OptionB"]</td>
+                                        <td>@dataRow["OptionC"]</td>
+                                        <td>@dataRow["OptionD"]</td>
+                                        <td>@dataRow["CorrectOption"]</td>
+                                        <td>@dataRow["QuestionMarks"]</td>
+
+
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div> *@
+
+                    <button type="submit" class="btn btn-success" >Save</button>
+
+                    <a class="btn btn-secondary" asp-controller="QuizWiseQuestions" asp-action="QuizWiseQuestionsList">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</main>

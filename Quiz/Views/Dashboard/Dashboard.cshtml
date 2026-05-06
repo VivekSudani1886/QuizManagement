@@ -1,0 +1,185 @@
+﻿@model Dictionary<string, object>
+
+@{
+    ViewData["Title"] = "Dashboard";
+    var countModel = Model["DashboardCount"] as QuizManagementSystem.Models.CountModel;
+    var questionLevelList = Model["QuestionLevelCount"] as List<QuizManagementSystem.Models.Question_Level_Name_CountModel>;
+}
+<main id="main" class="main">
+
+    <div class="pagetitle">
+        <h1>Dashboard</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active">Dashboard</li>
+            </ol>
+        </nav>
+    </div><!-- End Page Title -->
+    <section class="container mt-4">
+        <div class="row g-4">
+            <!-- Stats Cards -->
+            <div class="col-md-4">
+                <div class="card text-white bg-primary p-3">
+                    <h4>Total Quizzes</h4>
+                    <p class="display-6">@countModel.QuizCount</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-success p-3">
+                    <h4>Total Questions</h4>
+                    <p class="display-6">@countModel.QuestionCount</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-white bg-danger p-3">
+                    <h4>Difficulty Levels</h4>
+                    <p class="display-6">@countModel.QuestionLevelCount</p>
+                </div>
+            </div>
+            @* <div class="col-md-3"> *@
+            @*     <div class="card text-white bg-danger p-3"> *@
+            @*         <h4>QuizWiseQuestion</h4> *@
+            @*         <p class="display-6">@countModel.QuizWiseQuestionCount</p> *@
+            @*     </div> *@
+            @* </div> *@
+        </div>
+        @* <div class="row mt-4"> *@
+        @*     <div class="col-md-4"> *@
+        @*         <div class="card text-white mb-3" style="background: linear-gradient(135deg, #38ef7d, #11998e); border: none; border-radius: 1rem;"> *@
+        @*             <div class="card-body d-flex align-items-center"> *@
+        @*                 <i class="bi bi-emoji-smile fs-1 me-3"></i> *@
+        @*                 <div> *@
+        @*                     <h5 class="card-title mb-1">Easy Questions</h5> *@
+                         
+        @*                     <p class="card-text fs-2 fw-bold">@countModel.EasyCount</p> <!-- Replace with dynamic value --> *@
+        @*                 </div> *@
+        @*             </div> *@
+        @*         </div> *@
+        @*     </div> *@
+        @*     <div class="col-md-4"> *@
+        @*         <div class="card text-white mb-3" style="background: linear-gradient(135deg, #f7971e, #ffd200); border: none; border-radius: 1rem;"> *@
+        @*             <div class="card-body d-flex align-items-center"> *@
+        @*                 <i class="bi bi-emoji-neutral fs-1 me-3"></i> *@
+        @*                 <div> *@
+        @*                     <h5 class="card-title mb-1">Medium Questions</h5> *@
+        @*                     <p class="card-text fs-2 fw-bold">@countModel.MediumCount</p> <!-- Replace with dynamic value --> *@
+        @*                 </div> *@
+        @*             </div> *@
+        @*         </div> *@
+        @*     </div> *@
+        @*     <div class="col-md-4"> *@
+        @*         <div class="card text-white mb-3" style="background: linear-gradient(135deg, #f85032, #e73827); border: none; border-radius: 1rem;"> *@
+        @*             <div class="card-body d-flex align-items-center"> *@
+        @*                 <i class="bi bi-emoji-frown fs-1 me-3"></i> *@
+        @*                 <div> *@
+        @*                     <h5 class="card-title mb-1">Hard Questions</h5> *@
+        @*                     <p class="card-text fs-2 fw-bold">@countModel.HardCount</p> <!-- Replace with dynamic value --> *@
+        @*                 </div> *@
+        @*             </div> *@
+        @*         </div> *@
+        @*     </div> *@
+        @* </div> *@
+
+        <!-- Latest Quizzes & Questions in Card Format -->
+        @* <div class="row mt-4"> *@
+        @*     <div class="col-md-6"> *@
+        @*         <div class="card p-3"> *@
+        @*             <h5 class="card-title">Latest Quizzes</h5> *@
+        @*             <ul class="list-group"> *@
+        @*                 <li class="list-group-item">Quiz 1</li> *@
+        @*                 <li class="list-group-item">Quiz 2</li> *@
+        @*                 <li class="list-group-item">Quiz 3</li> *@
+        @*             </ul> *@
+        @*         </div> *@
+        @*     </div> *@
+        @*     <div class="col-md-6"> *@
+        @*         <div class="card p-3"> *@
+        @*             <h5 class="card-title">Latest Questions</h5> *@
+        @*             <ul class="list-group"> *@
+        @*                 <li class="list-group-item">What is Bootstrap?</li> *@
+        @*                 <li class="list-group-item">Explain Chart.js?</li> *@
+        @*                 <li class="list-group-item">What is HTML?</li> *@
+        @*             </ul> *@
+        @*         </div> *@
+        @*     </div> *@
+        @* </div> *@
+        <div class="col-12">
+            <div class="card recent-sales shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Question Level Summary</h5>
+
+                    @if (questionLevelList != null && questionLevelList.Any())
+                    {
+                        <div class="table-responsive ">
+                            <table class="table table-primary table-hover table-striped table-sm text-center align-middle">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>Level</th>
+                                        <th>Count</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var item in questionLevelList)
+                                    {
+                                        <tr style="cursor:pointer" onclick="location.href='@Url.Action("QuestionList", "Question", new { QuestionLevel = item.QuestionLevel })'">
+                                            <td>@item.QuestionLevel</td>
+                                            <td>@item.Question_Level_Count</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="alert alert-warning text-center my-3">
+                            No data available for question levels.
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+        <!-- Chart Section -->
+        <div class="row mt-4"> 
+            <div class="col-md-6 mx-auto">
+                <div class="card p-3">
+                    <h5 class="card-title">Quiz Statistics</h5>
+                    <canvas id="quizChart" style="max-width: 300px; margin: auto;"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const ctx = document.getElementById('quizChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'pie',
+                data: {
+                    labels: ['Easy', 'Medium', 'Hard'],
+                    datasets: [{
+                        label: 'Questions Per Level',
+                        data: [40, 35, 25],
+                        backgroundColor: ['rgba(54, 162, 235, 0.7)', 'rgba(75, 192, 192, 0.7)', 'rgba(255, 99, 132, 0.7)'],
+                        borderColor: ['rgba(54, 162, 235, 1)', 'rgba(75, 192, 192, 1)', 'rgba(255, 99, 132, 1)'],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: false,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top'
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+
+
+</main><!-- End #main -->

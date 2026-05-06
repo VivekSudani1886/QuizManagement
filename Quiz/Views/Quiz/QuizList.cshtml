@@ -1,0 +1,184 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<h2 id="demo">Meet the Team</h2>
+<main id="main" class="main flex-grow-1">
+    <div class="pagetitle">
+        <h1>Quiz List</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a asp-controller="Dashboard" asp-action="Dashboard">Home</a></li>
+                <li class="breadcrumb-item">Quiz</li>
+                <li class="breadcrumb-item active">Quiz List</li>
+            </ol>
+        </nav>
+    </div><!-- End Page Title -->
+    <!-- Filter Section -->
+    <section class="section mb-3">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Search</h5>
+                <form id="quizFilterForm">
+                    <div class="row">
+                        <!-- Quiz Name -->
+                        <div class="col-md-4 mb-3">
+                            <label for="quizName" class="form-label">Quiz Name</label>
+                            <input type="text" id="quizName" class="form-control" placeholder="Enter Quiz Name">
+                        </div>
+
+                        <!-- Min Question -->
+                        <div class="col-md-4 mb-3">
+                            <label for="minQuestion" class="form-label">Min Question</label>
+                            <input type="number" id="minQuestion" class="form-control" placeholder="0">
+                        </div>
+
+                        <!-- Max Question -->
+                        <div class="col-md-4 mb-3">
+                            <label for="maxQuestion" class="form-label">Max Question</label>
+                            <input type="number" id="maxQuestion" class="form-control" placeholder="0">
+                        </div>
+
+                        <!-- From Quiz Date -->
+                        <div class="col-md-4 mb-3">
+                            <label for="fromQuizDate" class="form-label">From Quiz Date</label>
+                            <input type="date" id="fromQuizDate" class="form-control">
+                        </div>
+
+                        <!-- To Quiz Date -->
+                        <div class="col-md-4 mb-3">
+                            <label for="toQuizDate" class="form-label">To Quiz Date</label>
+                            <input type="date" id="toQuizDate" class="form-control">
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="d-flex justify-content-start">
+                        <button type="button" class="btn btn-success me-2" id="searchButton">Search</button>
+                        <button type="reset" class="btn btn-danger" id="resetButton">Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- End Filter Section -->
+
+    <section class="section">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="card-title">Quiz Table</h5>
+                            <a class="btn btn-primary " asp-controller="Quiz" asp-action="QuizAddEdit">
+                                <i class="bi-plus-lg "></i>Add Quiz
+                            </a>
+                           
+                        </div>
+                        <div class="d-flex justify-content-end align-items-center mb-3">
+                            
+                            <a class="btn btn-danger d-flex align-items-center" asp-controller="Quiz" asp-action="ExportToExcel">
+                                Excel File
+                            </a>
+
+                        </div>
+
+
+                        <!-- Table with stripped rows -->
+                        <table class="table datatable table-striped" id="quizTable">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">Sr.No</th>
+                                    <th class="text-left">Quiz Name</th>
+                                    <th class="text-center" data-type="date" data-format="DD/MM/YYYY">Quiz Date</th>
+                                    <th class="text-center">Total Questions</th>
+                                    <th class="text-center col-3" data-orderable="false">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @model DataTable
+                                @using System.Data
+
+                                @foreach (DataRow dataRow in Model.Rows)
+                                {
+                                    <tr>
+                                        
+                                        <td class="text-center">@dataRow["USERID"]</td>
+
+                                        
+                                        <td class="text-left">@dataRow["QuizName"]</td>
+
+                                        
+                                        <td class="text-center">@dataRow["QUIZDATE"]</td>
+
+                                       
+                                        <td class="text-center">@dataRow["TOTALQUESTIONS"]</td>
+
+                                       
+                                        <td class="d-flex justify-content-evenly">
+                                            <a class="btn btn-success" asp-controller="Quiz" asp-action="QuizAddEdit" asp-route-QuizID="@dataRow["QuizID"]">
+                                                <i class="bi-pencil-square"></i>
+                                            </a>
+                                            <a class="btn btn-danger" asp-action="QuizDelete" asp-route-QuizID="@dataRow["QuizID"]" asp-controller="Quiz">
+                                                <i class="bi-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main><!-- End #main -->
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const quizNameInput = document.getElementById("quizName");
+        const minQuestionInput = document.getElementById("minQuestion");
+        const maxQuestionInput = document.getElementById("maxQuestion");
+        const fromQuizDateInput = document.getElementById("fromQuizDate");
+        const toQuizDateInput = document.getElementById("toQuizDate");
+        const tableRows = document.querySelectorAll("#quizTable tbody tr");
+
+        function filterTable() {
+            const quizName = quizNameInput.value.toLowerCase();
+            const minQuestions = parseInt(minQuestionInput.value) || 0;
+            const maxQuestions = parseInt(maxQuestionInput.value) || Infinity;
+            const fromDate = new Date(fromQuizDateInput.value);
+            const toDate = new Date(toQuizDateInput.value);
+
+            tableRows.forEach(row => {
+                const rowQuizName = row.cells[1].textContent.toLowerCase();
+                const rowQuestions = parseInt(row.cells[3].textContent) || 0;
+                const rowDate = new Date(row.cells[2].textContent.split("/").reverse().join("-"));
+
+                const nameMatch = quizName === "" || rowQuizName.includes(quizName);
+                const questionMatch = rowQuestions >= minQuestions && rowQuestions <= maxQuestions;
+                const dateMatch = (!fromQuizDateInput.value || rowDate >= fromDate) && (!toQuizDateInput.value || rowDate <= toDate);
+
+                row.style.display = nameMatch && questionMatch && dateMatch ? "" : "none";
+            });
+        }
+
+        quizNameInput.addEventListener("input", filterTable);
+        minQuestionInput.addEventListener("input", filterTable);
+        maxQuestionInput.addEventListener("input", filterTable);
+        fromQuizDateInput.addEventListener("change", filterTable);
+        toQuizDateInput.addEventListener("change", filterTable);
+
+        document.getElementById("resetButton").addEventListener("click", () => {
+            quizNameInput.value = "";
+            minQuestionInput.value = "";
+            maxQuestionInput.value = "";
+            fromQuizDateInput.value = "";
+            toQuizDateInput.value = "";
+            filterTable();
+        });
+    });
+</script>

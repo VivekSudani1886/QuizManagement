@@ -1,0 +1,62 @@
+﻿
+@model DataTable
+@using System.Data
+
+
+<main id="main" class="main">
+
+    <div class="pagetitle">
+        <h1>Quiz wise Question</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a asp-controller="Home" asp-action="Index">
+                        Home
+                    </a>
+                </li>
+                <li class="breadcrumb-item">Quiz Details</li>
+            </ol>
+        </nav>
+    </div><!-- End Page Title -->
+
+
+    <section class="section">
+        <div class="row">
+            <div class="col-lg-12">
+
+                <div class="card">
+                    <div class="card-body">
+
+                        <!-- Table with stripped rows -->
+                        <div class="table-responsive">
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Quiz Name</th>
+                                        <th>Entered Questions</th>
+                                        <th>User Name</th>
+
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (DataRow dataRow in Model.Rows)
+                                    {
+                                        <tr>
+                                            <td>@dataRow["QuizName"]</td>
+                                            <td>@dataRow["QuestionText"]</td>
+                                            <td>@dataRow["UserName"]</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                        <!-- End Table with stripped rows -->
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main><!-- End #main -->

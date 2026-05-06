@@ -1,0 +1,110 @@
+﻿
+<main id="main" class="main flex-grow-1">
+
+    <div class="pagetitle">
+        <h1>Question Level List</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item">Question Level</li>
+                <li class="breadcrumb-item active">Question Level List</li>
+            </ol>
+        </nav>
+    </div>
+    <section class="section mb-3">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Filter Question Levels</h5>
+                <div class="d-flex mb-3">
+                    <input type="text" id="searchInput" class="form-control me-2" placeholder="Search Level...">
+                    <select id="levelFilter" class="form-control">
+                        <option value="">All Levels</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+                <div class="d-flex justify-content-start mb-3">
+                    <button type="button" class="btn btn-success me-2" id="searchButton">Search</button>
+                    <button type="reset" class="btn btn-danger" id="resetButton">Reset</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ✅ End Filter Section -->
+
+    <section class="section">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="card-title">Question Level Table</h5>
+                            <a class="btn btn-primary d-flex align-items-center" asp-controller="QuestionLevel" asp-action="QuestionLevelAddEdit">
+                                <i class="bi-plus-lg me-1 fs-5"></i>Add Question Level
+                            </a>
+                        </div>
+
+                        <!-- ✅ Table with stripped rows -->
+                        <table class="table table-striped align-middle text-center datatable " id="questionLevelTable">
+                            <thead>
+                                <tr>
+                                    <th style="width: 10%;">Sr.No</th>
+                                    <th style="width: 30%;">Question Level</th>
+                                    <th style="width: 30%;">User Name</th>
+                                    <th style="width: 30%;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @model DataTable
+                                @using System.Data
+
+                                @foreach (DataRow dataRow in Model.Rows)
+                                {
+                                    <tr>
+                                        <td>@dataRow["QUESTIONLEVELID"]</td>
+                                        <td>@dataRow["QUESTIONLEVEL"]</td>                       
+                                        <td>@dataRow["USERNAME"]</td>
+                                        <td class="d-flex justify-content-evenly">
+                                            <a class="btn btn-success" asp-controller="QuestionLevel" asp-route-QuestionLevelID="@dataRow["QuestionLevelID"]"  asp-action="QuestionLevelAddEdit"><i class="bi-pencil-square"></i></a>
+                                            <a class="btn btn-danger" asp-action="QuestionLevelDelete" asp-controller="QuestionLevel" asp-route-QuestionLevelID="@dataRow["QuestionLevelID"]"><i class="bi-trash"></i></a>
+                                            @* <a class="btn btn-danger asp-action="QuizWiseQuestionDelete" asp-route-QuizWiseQuestionsID="@dataRow["QuizWiseQuestionsID"]" asp-controller="QuizWiseQuestions"><i class="bi-trash"></i></a> *@
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                        <!-- ✅ End Table -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</main><!-- End #main -->
+<!-- ✅ JavaScript for Filtering -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const searchInput = document.getElementById("searchInput");
+        const levelFilter = document.getElementById("levelFilter");
+        const tableRows = document.querySelectorAll("#questionLevelTable tbody tr");
+
+        function filterTable() {
+            const searchText = searchInput.value.toLowerCase();
+            const selectedLevel = levelFilter.value;
+
+            tableRows.forEach(row => {
+                const questionLevel = row.cells[1].textContent.toLowerCase();
+
+                const textMatch = questionLevel.includes(searchText);
+                const levelMatch = selectedLevel === "" || questionLevel === selectedLevel.toLowerCase();
+
+                row.style.display = textMatch && levelMatch ? "" : "none";
+            });
+        }
+
+        searchInput.addEventListener("input", filterTable);
+        levelFilter.addEventListener("change", filterTable);
+    });
+</script>

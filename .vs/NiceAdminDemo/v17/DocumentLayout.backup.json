@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\quizwisequestion\\quizwisequestionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\quizwisequestion\\quizwisequestionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\quizwisequestion\\quizwisequestionaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\quizwisequestion\\quizwisequestionaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\controllers\\quizwisequestioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:controllers\\quizwisequestioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\questionlevel\\questionlevellist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\questionlevel\\questionlevellist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\questionlevel\\questionleveladdedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\questionlevel\\questionleveladdedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\controllers\\questionlevelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:controllers\\questionlevelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\question\\questionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\question\\questionlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\question\\questionaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\question\\questionaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\quiz\\quizlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\quiz\\quizlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\quiz\\quizaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\quiz\\quizaddedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\views\\user\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:views\\user\\registration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\controllers\\questioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:controllers\\questioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|a:\\study\\du\\sem 4\\asp .net core\\quiz\\controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34659AD7-B4CB-452E-8D9A-FC83A5CB9F72}|NiceAdminDemo.csproj|solutionrelative:controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Registration.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\User\\Registration.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Registration.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\User\\Registration.cshtml",
+              "RelativeToolTip": "Views\\User\\Registration.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T01:07:41.001Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuizwiseQuestionAddEdit.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuizWiseQuestion\\QuizwiseQuestionAddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuizWiseQuestion\\QuizwiseQuestionAddEdit.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuizWiseQuestion\\QuizwiseQuestionAddEdit.cshtml",
+              "RelativeToolTip": "Views\\QuizWiseQuestion\\QuizwiseQuestionAddEdit.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAmwGIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-30T15:11:40.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuestionLevelList.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuestionLevel\\QuestionLevelList.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuestionLevel\\QuestionLevelList.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuestionLevel\\QuestionLevelList.cshtml",
+              "RelativeToolTip": "Views\\QuestionLevel\\QuestionLevelList.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAmwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-30T15:04:20.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuestionLevelAddEdit.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuestionLevel\\QuestionLevelAddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuestionLevel\\QuestionLevelAddEdit.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuestionLevel\\QuestionLevelAddEdit.cshtml",
+              "RelativeToolTip": "Views\\QuestionLevel\\QuestionLevelAddEdit.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwC8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-30T15:01:20.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QuestionLevelController.cs",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuestionLevelController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuestionLevelController.cs",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuestionLevelController.cs",
+              "RelativeToolTip": "Controllers\\QuestionLevelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T15:00:37.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Login.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "Views\\User\\Login.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDQAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-24T01:00:31.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T01:00:05.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuizWiseQuestionList.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuizWiseQuestion\\QuizWiseQuestionList.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuizWiseQuestion\\QuizWiseQuestionList.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\QuizWiseQuestion\\QuizWiseQuestionList.cshtml",
+              "RelativeToolTip": "Views\\QuizWiseQuestion\\QuizWiseQuestionList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-23T15:11:01.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuizWiseQuestionController.cs",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuizWiseQuestionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuizWiseQuestionController.cs",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuizWiseQuestionController.cs",
+              "RelativeToolTip": "Controllers\\QuizWiseQuestionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-23T15:10:46.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QuestionList.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Question\\QuestionList.cshtml",
+              "RelativeDocumentMoniker": "Views\\Question\\QuestionList.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Question\\QuestionList.cshtml",
+              "RelativeToolTip": "Views\\Question\\QuestionList.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAWwBsAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-21T18:10:19.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuestionAddEdit.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Question\\QuestionAddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Question\\QuestionAddEdit.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Question\\QuestionAddEdit.cshtml",
+              "RelativeToolTip": "Views\\Question\\QuestionAddEdit.cshtml",
+              "ViewState": "AgIAALUAAAAAAAAAAAAmwMsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-21T17:59:54.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuestionController.cs",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuestionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuestionController.cs",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuestionController.cs",
+              "RelativeToolTip": "Controllers\\QuestionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T17:52:15.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuizList.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Quiz\\QuizList.cshtml",
+              "RelativeDocumentMoniker": "Views\\Quiz\\QuizList.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Quiz\\QuizList.cshtml",
+              "RelativeToolTip": "Views\\Quiz\\QuizList.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAWwBoAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-21T17:38:58.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QuizAddEdit.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Quiz\\QuizAddEdit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Quiz\\QuizAddEdit.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Quiz\\QuizAddEdit.cshtml",
+              "RelativeToolTip": "Views\\Quiz\\QuizAddEdit.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwEQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-21T17:20:00.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuizController.cs",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuizController.cs",
+              "RelativeDocumentMoniker": "Controllers\\QuizController.cs",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Controllers\\QuizController.cs",
+              "RelativeToolTip": "Controllers\\QuizController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T17:17:44.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-17T04:57:58.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "A:\\STUDY\\DU\\SEM 4\\ASP .NET CORE\\Quiz\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAmwEwBAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-17T04:45:11.827Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

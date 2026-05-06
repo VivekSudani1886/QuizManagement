@@ -1,0 +1,92 @@
+﻿@model QuizModel
+@using QuizManagementSystem.Models
+
+
+<main id="main" class="main flex-grow-1">
+    <div class="pagetitle">
+        <h1>Quiz</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">Quiz</li>
+                <li class="breadcrumb-item active">Add / Edit Quiz</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Add / Edit Quiz</h5>
+
+            <form  asp-controller="Quiz" asp-action="QuizAddEditMethod" method="post" class="row g-3">
+               
+                
+                
+                <input type="hidden" asp-for="@Model.QuizID" />
+             
+    
+
+                <div class="col-md-12">
+                    <div class="form-floating">
+                        <input asp-for="QuizName" class="form-control" id="floatingName" placeholder="Quiz Name">
+                        <label for="floatingName">Quiz Name</label>
+                        <span asp-validation-for="QuizName" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="form-floating">
+                        <input asp-for="TotalQuestions" type="number" class="form-control" id="floatingTotalQuestions" placeholder="Total Questions">
+                        <label for="floatingTotalQuestions">Total Questions</label>
+                        <span asp-validation-for="TotalQuestions" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="form-floating">
+                        <input asp-for="QuizDate" type="date" class="form-control" id="floatingDate" placeholder="Quiz Date">
+                        <label for="floatingDate">Quiz Date</label>
+                        <span asp-validation-for="QuizDate" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-12"> 
+                    <div class="form-floating"> 
+                         <input asp-for="UserID"  class="form-control" type="text" placeholder="">
+                        <label for="floatingdate">UserID</label>
+                        <span asp-validation-for="UserID" class="text-danger"></span>
+                    </div>
+                </div>
+
+
+                @* <div class="col-md-12"> *@
+                @* <select class="form-control" asp-for="UserID" class="form-select border border-2"> *@
+                @*     <option disabled selected>Select User</option> *@
+                @*     @foreach (var USER in ViewBag.UserList) *@
+                @*     { *@
+                @*             <option value="@USER.UserID">@USER.UserName</option> *@
+                @*     } *@
+                @* </select><label asp-for="UserID">Question Level</label> *@
+                @* <span asp-validation-for="UserID" class="text-danger"></span> *@
+                @* </div> *@
+
+                <div class="text-center pt-3">
+                    <button type="submit" class="btn btn-success" asp-action="QuizAddEditMethod" asp-controller="Quiz">Save</button>
+                    <button type="button" class="btn btn-danger" onclick="window.location.href='/Quiz/QuizList'">Cancel</button>
+                </div>
+
+                
+                @* <div>
+                @*     @Html.ActionLink("ADD Quiz","QuizList","Quiz") *@
+                @*     <a herf = "@Url.Action("QuizList","Quiz")">QuizAdd</a> *@
+                @* </div> *@
+
+                @* @Url.Action("QuizAddEdit","Quiz") *@
+
+                @* <p>    This link is generateed in the view *@
+                @*     @Html.ActionLink("Simple link to a 'Quiz' contoller 'QuizList' action","QuizList","Quiz") *@
+                @* </p> *@
+
+                @* @Html.ActionLink("Link to  Index action","QuizList","Quiz",null,new{@class = "btn btn-primary"}) *@
+
+            </form>
+        </div>
+    </div>
+</main>

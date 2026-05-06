@@ -1,0 +1,88 @@
+﻿@using QuizManagementSystem.Models
+
+@model QuestionLevelModel
+<main id="main" class="main flex-grow-1">
+
+    <div class="pagetitle">
+        <h1>QuestionLevel</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">QuestionLevel</li>
+                <li class="breadcrumb-item active">QuestionLevelAddEdit</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Add / Edit QuestionLevel</h5>
+
+            <form class="row g-3">
+
+                <input type="hidden" asp-for="QuestionLevelID" />
+                @* <input type="hidden" asp-for="UserID" /> *@
+
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <select class="form-control form-select border border-2" asp-for="QuestionLevelID">
+                            <option disabled selected>Select QuestionLevel</option>
+                            @foreach (var QuestionLevel in ViewBag.QuestionLevelList)
+                            {
+                                <option value="@QuestionLevel.QuestionLevelID">@QuestionLevel.QuestionLevel</option>
+                            }
+                        </select>
+                        <label asp-for="QuestionLevelID">Question Level</label>
+                        <span asp-validation-for="QuestionLevelID" class="text-danger"></span>
+
+                    </div>
+                </div>
+                @* <div class="col-md-12"> *@
+                @*     <div class="form-floating"> *@
+                @*         <input type="text" *@
+                @*                class="form-control" *@
+                @*                id="floatingLevel" *@
+                @*                placeholder="Enter the Question Level" asp-for="QuestionLevel"> *@
+                @*         <label for="floatingLevel">Question Level</label> *@
+                @*         <span asp-validation-for="QuestionLevel" class="text-danger"></span> *@
+
+                        
+                @*     </div> *@
+                @* </div> *@
+
+                @* <div class="col-md-12"> *@
+                @*     <div class="form-floating"> *@
+                @*         <input type="text" *@
+                @*                class="form-control" *@
+                @*                id="floatingLevel" *@
+                @*                placeholder="Enter the Question Level" asp-for="QuestionLevelID"> *@
+                @*         <label for="floatingLevel">Question LevelID</label> *@
+                @*         <span asp-validation-for="QuestionLevelID" class="text-danger"></span> *@
+
+
+                @*     </div> *@
+                @* </div> *@
+
+                <div class="col-md-12"> 
+                     <div class="form-floating"> 
+                         <input type="text" 
+                               class="form-control" 
+                                id="floatingLevel" 
+                                placeholder="Enter the Question Level" asp-for="UserID"> 
+                         <label for="floatingLevel">UserID</label> 
+                         <span asp-validation-for="UserID" class="text-danger"></span> 
+
+
+                     </div> 
+                 </div>
+
+
+                <div class="text-center pt-3">
+                    <button type="submit" class="btn btn-success" asp-controller="QuestionLevel" asp-action="QuestionLevelAddEditMethod">Save</button>
+                    <a type="button" class="btn btn-danger" asp-action="QuestionLevelList" asp-controller="QuestionLevel">Cancel</a>             
+                </div>
+            </form>
+
+
+        </div>
+    </div>
+</main>

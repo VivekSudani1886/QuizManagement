@@ -1,0 +1,196 @@
+﻿@model QuestionModel
+@using QuizManagementSystem.Models
+
+<main id="main" class="main flex-grow-1">
+    <div class="pagetitle">
+        <h1>Question</h1>
+        <nav>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">Question</li>
+                <li class="breadcrumb-item active">QuestionAddEdit</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title pb-0 mb-0">Add / Edit Question</h5>
+            <p> </p>
+            <form asp-controller="Question" method="post" asp-action="QuestionAddEditMethod" class="row g-3">
+                <!-- Question Type --> 
+                 <div class="col-md-6">  
+                     <div class="form-floating">  
+                         <select class="form-select border border-2" name="QuestionType" asp-for="QuestionType" id="floatingQuestionType">  
+                             <option value="" selected disabled>Select Question Type</option>  
+                              <option value="True" >MCQ</option>  
+                              <option value="false">True / False</option>  
+                          </select>  
+                          <label asp-for="QuestionType">Question Type</label>  
+                          <span asp-validation-for="QuestionType" class="text-danger"></span>  
+                     </div>  
+                  </div> 
+
+
+                @* Hidden fields *@
+
+                <input type="hidden" asp-for="QuestionID" />
+                @* <input type="hidden" asp-for="UserID" /> *@
+
+                <!-- Active Status -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <select class="form-select border border-2" id="floatingActiveStatus" asp-for="IsActive">
+                            <option value="" selected disabled>Select IsActive </option>
+
+                            <option value="True">True</option>
+                            <option  value="False">False</option>
+                        </select>
+                        <label asp-for="IsActive">Active Status</label>
+                        <span asp-validation-for="IsActive" class="text-danger"></span>
+
+                    </div>
+                </div>
+
+                <!-- Question Text -->
+                <div class="col-md-12">
+                    <div class="form-floating">
+                        <input type="text" asp-for="QuestionText" class="form-control border border-2" id="floatingQuestionText" placeholder="QuestionText">
+                        <label asp-for="QuestionText">Question Text</label>
+                        <span asp-validation-for="QuestionText" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <!-- Options A to D -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input asp-for="OptionA" type="text" class="form-control border border-2" id="floatingOptionA" placeholder="Option A">
+                        <label asp-for="OptionA">Option A</label>
+                        <span asp-validation-for="OptionA" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input asp-for="OptionB" type="text" class="form-control border border-2" id="floatingOptionB" placeholder="Option B">
+                        <label asp-for="OptionB">Option B</label>
+                        <span asp-validation-for="OptionB" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input asp-for="OptionC" type="text" class="form-control border border-2" id="floatingOptionC" placeholder="Option C">
+                        <label asp-for="OptionC">Option C</label>
+                        <span asp-validation-for="OptionC" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input asp-for="OptionD" type="text" class="form-control border border-2" id="floatingOptionD" placeholder="Option D">
+                        <label asp-for="OptionD">Option D</label>
+                        <span asp-validation-for="OptionD" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="col-md-12"> 
+                     <div class="form-floating"> 
+                         <input asp-for="UserID" type="text" class="form-control border border-2" id="floatingOptionD" placeholder="Userid"> 
+                         <label asp-for="UserID">userid</label> 
+                         <span asp-validation-for="UserID" class="text-danger"></span> 
+                     </div> 
+                 </div>
+
+                @* <div class="col-md-6"> *@
+                @*     <div class="form-floating"> *@
+                @*         <input asp-for="QuestionID" type="text" class="form-control border border-2" id="floatingOptionD" placeholder="questionid"> *@
+                @*         <label asp-for="QuestionID">questitonid</label> *@
+                @*         <span asp-validation-for="QuestionID" class="text-danger"></span> *@
+                @*     </div> *@
+                @* </div> *@
+
+
+                <!-- Correct Option Dropdown -->
+                <div class="col-md-12">
+                    <div class="form-floating">
+                        <select asp-for="CorrectOption" class="form-select border border-2" id="floatingCorrectOption">
+                            <option value="" selected disabled>Select Correct Option</option>
+                            <option value="A">Option A</option>
+                            <option value="B">Option B</option>
+                            <option value="C">Option C</option>
+                            <option value="D">Option D</option>
+                        </select>
+                        <label asp-for="CorrectOption">Correct Option</label>
+                        <span asp-validation-for="CorrectOption" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <!-- Question Marks -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="number" asp-for="QuestionMarks" class="form-control border border-2" id="floatingQuestionMarks" placeholder="Question Marks">
+                        <label asp-for="QuestionMarks">Question Marks</label>
+                        <span asp-validation-for="QuestionMarks" class="text-danger"></span>
+                    </div>
+                </div>
+
+                @* <div class="col-md-6"> *@
+                @*     <div class="form-floating"> *@
+                @*         <input type="number" asp-for="QuestionLevelID" class="form-control border border-2" id="floatingQuestionMarks" placeholder="Question Marks"> *@
+                @*         <label asp-for="QuestionLevelID">Question Level ID</label> *@
+                @*         <span asp-validation-for="QuestionLevelID" class="text-danger"></span> *@
+                @*     </div> *@
+                @* </div> *@
+
+
+                <!-- Question Level -->
+
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <select class="form-control form-select border border-2" asp-for="QuestionLevelID">
+                            <option disabled selected>Select QuestionLevel</option>
+                            @foreach (var QuestionLevel in ViewBag.QuestionLevelList)
+                            {
+                                <option value="@QuestionLevel.QuestionLevelID">@QuestionLevel.QuestionLevel</option>
+                            }
+                        </select>
+                        <label asp-for="QuestionLevelID">Question Level</label>
+                        <span asp-validation-for="QuestionLevelID" class="text-danger"></span>
+
+                    </div>
+                </div>
+
+                <!-- Form Actions -->
+                <div class="text-center pt-3">
+                    <button type="submit" class="btn btn-success" asp-action="QuestionAddEditMethod" asp-controller="Question">Save</button>
+                    <a type="button" class="btn btn-danger" asp-action="QuestionList" asp-controller="Question">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</main>
+
+
+
+<style>
+    /* Add border around the radio button */
+    .custom-radio {
+        border: 2px solid #007bff; /* Blue border color */
+        border-radius: 50%; /* Ensure it's circular */
+        padding: 5px; /* Add padding for visibility */
+        margin: 5px; /* Adjust spacing */
+        width: 20px; /* Set width */
+        height: 20px; /* Set height */
+    }
+
+        /* Change border color on focus */
+        .custom-radio:focus {
+            outline: none; /* Remove default focus outline */
+            box-shadow: 0 0 5px #007bff;
+            border-color: #0056b3; /* Darker blue border on focus */
+        }
+
+    .d-none {
+        display: none !important;
+    }
+</style>
